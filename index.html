@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="birthday-message">
+            <h1 class="happy-birthday">Happy Birthday!</h1>
+            <p class="wish">Wishing you a day filled with love and joy</p>
+            <div class="sparkles">
+                <span>✨</span><span>🎉</span><span>✨</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Card -->
+    <div id="main-card" class="hidden">
+        <div class="card-container">
+            <div class="card-header">
+                <h2 class="card-title">Happy Birthday Beautiful!</h2>
+                <div class="hearts">
+                    <span class="heart">❤️</span>
+                    <span class="heart">💖</span>
+                    <span class="heart">💕</span>
+                </div>
+            </div>
+            <div class="photo-gallery">
+                <div class="photo-item">
+                    <img src="photo1.jpeg" alt="Memory 1">
+                    <div class="photo-overlay">Cherished Moments</div>
+                </div>
+                <div class="photo-item">
+                    <img src="photo2.jpeg" alt="Memory 2">
+                    <div class="photo-overlay">Beautiful Smiles</div>
+                </div>
+                <div class="photo-item">
+                    <img src="photo3.jpeg" alt="Memory 3">
+                    <div class="photo-overlay">Precious Memories</div>
+                </div>
+                <div class="photo-item">
+                    <img src="photo4.jpeg" alt="Memory 4">
+                    <div class="photo-overlay">Joyful Days</div>
+                </div>
+                <div class="photo-item">
+                    <img src="photo5.jpeg" alt="Memory 5">
+                    <div class="photo-overlay">Wonderful Times</div>
+                </div>
+                <div class="photo-item">
+                    <img src="photo6.jpeg" alt="Memory 6">
+                    <div class="photo-overlay">Forever in My Heart</div>
+                </div>
+            </div>
+            <div class="card-footer">
+                <p class="message">May your birthday be as amazing as you are! 🎂</p>
+                <button class="celebrate-btn" onclick="celebrate()">Celebrate! 🎉</button>
+            </div>
+        </div>
+
+        <!-- Floating Hearts Animation -->
+        <div class="floating-hearts">
+            <div class="heart-float">💖</div>
+            <div class="heart-float">❤️</div>
+            <div class="heart-float">💕</div>
+            <div class="heart-float">💗</div>
+            <div class="heart-float">💓</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
